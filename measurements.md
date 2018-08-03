@@ -9,3 +9,5 @@ Per place and transition (inside VNFs):
 Additionally:
 * queueLength: Number of tokens in the queue at a queuing place in front of a transition
 * processingDelay: Delay of a timed transition, e.g., representing the processing delay of a VNF
+
+Additional metrics can easily be added in the OMNeT++ base files, which implement the behavior (including measurement) of places and transitions.
