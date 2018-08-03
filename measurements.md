@@ -1,6 +1,6 @@
 # Recorded metrics in OMNeT++ simulations
 
-When running a compiled OMNeT++ simulation, several measurements are performed and the following metrics are collected. All measurements are saved as vectors with sampled values over time.
+When running a compiled OMNeT++ simulation, several measurements are performed and the following metrics are collected. All measurements are saved as vectors containing the measurement results over time. Measurements are written event-based, e.g., the size of incoming tokens `tokenInSize` is recorded directly when a token enters a place or transition.
 
 Per place and transition (inside VNFs):
 * tokenInSize: Size of incoming requests (tokens)
