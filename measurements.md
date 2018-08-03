@@ -1,0 +1,11 @@
+# Recorded metrics in OMNeT++ simulations
+
+When running a compiled OMNeT++ simulation, several measurements are performed and the following metrics are collected. All measurements are saved as vectors with sampled values over time.
+
+Per place and transition (inside VNFs):
+* tokenInSize: Size of incoming requests (tokens)
+* tokenInDelay: Delay from creation until arrival at the place/transition. Also useful for measuring end-to-end delay.
+
+Additionally:
+* queueLength: Number of tokens in the queue at a queuing place in front of a transition
+* processingDelay: Delay of a timed transition, e.g., representing the processing delay of a VNF
